@@ -1,0 +1,186 @@
+{
+  "products": [
+    {
+      "ProductID": "HT-1001",
+      "ProductName": "Notebook Pro 14",
+      "Category": "Laptops",
+      "Description": "14 inch Retina Display, 16GB RAM, 512GB SSD",
+      "Price": "1399.00",
+      "Currency": "USD",
+      "ImageURL": "https://ui5.sap.com/test-resources/sap/ui/documentation/sdk/images/HT-1003.jpg"
+    },
+    {
+      "ProductID": "HT-1002",
+      "ProductName": "NAS 4‑Bay Home",
+      "Category": "Storage",
+      "Description": "Quad‑core, 2GB RAM, 2×2.5GbE, RAID 0/1/5/6",
+      "Price": "499.00",
+      "Currency": "USD",
+      "ImageURL": "https://ui5.sap.com/test-resources/sap/ui/documentation/sdk/images/HT-1020.jpg"
+    },
+    {
+      "ProductID": "HT-1003",
+      "ProductName": "Mirrorless Camera S",
+      "Category": "Cameras",
+      "Description": "20MP Sensor, 4K/60fps, 15–45mm Lens",
+      "Price": "1299.00",
+      "Currency": "USD",
+      "ImageURL": "https://ui5.sap.com/test-resources/sap/ui/documentation/sdk/images/HT-1010.jpg"
+    },
+    {
+      "ProductID": "HT-1004",
+      "ProductName": "Wireless Headphones Studio",
+      "Category": "Audio",
+      "Description": "Active Noise Cancellation, 30h Battery, BT 5.3",
+      "Price": "349.00",
+      "Currency": "USD",
+      "ImageURL": "https://ui5.sap.com/test-resources/sap/ui/documentation/sdk/images/HT-1011.jpg"
+    },
+    {
+      "ProductID": "HT-1005",
+      "ProductName": "Smartwatch Active",
+      "Category": "Wearables",
+      "Description": "AMOLED, GPS, Heart Rate, SpO2, 7‑day Battery",
+      "Price": "229.00",
+      "Currency": "USD",
+      "ImageURL": "https://ui5.sap.com/test-resources/sap/ui/documentation/sdk/images/HT-1021.jpg"
+    },
+    {
+      "ProductID": "HT-1006",
+      "ProductName": "Fitness Band Fit+",
+      "Category": "Wearables",
+      "Description": "AMOLED, 5ATM, Sleep & Stress Tracking",
+      "Price": "79.00",
+      "Currency": "USD",
+      "ImageURL": "https://ui5.sap.com/test-resources/sap/ui/documentation/sdk/images/HT-1022.jpg"
+    },
+    {
+      "ProductID": "HT-1007",
+      "ProductName": "Notebook Pro 16",
+      "Category": "Laptops",
+      "Description": "16 inch Retina Display, 32GB RAM, 1TB SSD",
+      "Price": "1999.00",
+      "Currency": "USD",
+      "ImageURL": "https://ui5.sap.com/test-resources/sap/ui/documentation/sdk/images/HT-1004.jpg"
+    },
+    {
+      "ProductID": "HT-1008",
+      "ProductName": "Tablet Plus 10",
+      "Category": "Tablets",
+      "Description": "10.5 inch, 6GB RAM, 256GB Storage, Pen Support",
+      "Price": "649.00",
+      "Currency": "USD",
+      "ImageURL": "https://ui5.sap.com/test-resources/sap/ui/documentation/sdk/images/HT-1005.jpg"
+    },
+    {
+      "ProductID": "HT-1009",
+      "ProductName": "Tablet Ultra 12",
+      "Category": "Tablets",
+      "Description": "12.3 inch, 8GB RAM, 512GB Storage, Keyboard Cover",
+      "Price": "899.00",
+      "Currency": "USD",
+      "ImageURL": "https://ui5.sap.com/test-resources/sap/ui/documentation/sdk/images/HT-1006.jpg"
+    },
+    {
+      "ProductID": "HT-1010",
+      "ProductName": "Smartphone X1",
+      "Category": "Phones",
+      "Description": "6.1 inch OLED, 8GB RAM, 256GB Storage, 5G",
+      "Price": "799.00",
+      "Currency": "USD",
+      "ImageURL": "https://ui5.sap.com/test-resources/sap/ui/documentation/sdk/images/HT-1007.jpg"
+    },
+    {
+      "ProductID": "HT-1011",
+      "ProductName": "Smartphone X1 Pro",
+      "Category": "Phones",
+      "Description": "6.7 inch OLED, 12GB RAM, 512GB Storage, 5G",
+      "Price": "999.00",
+      "Currency": "USD",
+      "ImageURL": "https://ui5.sap.com/test-resources/sap/ui/documentation/sdk/images/HT-1008.jpg"
+    },
+    {
+      "ProductID": "HT-1012",
+      "ProductName": "DSLR Camera Pro 24",
+      "Category": "Cameras",
+      "Description": "24MP Sensor, 4K Video, 18–55mm Lens Kit",
+      "Price": "1149.00",
+      "Currency": "USD",
+      "ImageURL": "https://ui5.sap.com/test-resources/sap/ui/documentation/sdk/images/HT-1009.jpg"
+    },
+    
+    {
+      "ProductID": "HT-1013",
+      "ProductName": "Bluetooth Speaker Max",
+      "Category": "Audio",
+      "Description": "360° Sound, IPX7 Waterproof, 20h Playback",
+      "Price": "199.00",
+      "Currency": "USD",
+      "ImageURL": "https://ui5.sap.com/test-resources/sap/ui/documentation/sdk/images/HT-1012.jpg"
+    },
+    {
+      "ProductID": "HT-1014",
+      "ProductName": "Color Laser Printer L500",
+      "Category": "Printers",
+      "Description": "Duplex, Wi‑Fi, 28 ppm, 1200 dpi",
+      "Price": "429.00",
+      "Currency": "USD",
+      "ImageURL": "https://ui5.sap.com/test-resources/sap/ui/documentation/sdk/images/HT-1013.jpg"
+    },
+    {
+      "ProductID": "HT-1015",
+      "ProductName": "InkTank Printer IT-400",
+      "Category": "Printers",
+      "Description": "Ultra‑low cost printing, Wi‑Fi, Mobile Print",
+      "Price": "259.00",
+      "Currency": "USD",
+      "ImageURL": "https://ui5.sap.com/test-resources/sap/ui/documentation/sdk/images/HT-1014.jpg"
+    },
+    {
+      "ProductID": "HT-1016",
+      "ProductName": "Gaming Mouse GX",
+      "Category": "Accessories",
+      "Description": "12K DPI Sensor, RGB, 6 Buttons",
+      "Price": "59.00",
+      "Currency": "USD",
+      "ImageURL": "https://ui5.sap.com/test-resources/sap/ui/documentation/sdk/images/HT-1015.jpg"
+    },
+    {
+      "ProductID": "HT-1017",
+      "ProductName": "Mechanical Keyboard MK‑Pro",
+      "Category": "Accessories",
+      "Description": "Hot‑swappable, PBT Keycaps, RGB Backlight",
+      "Price": "129.00",
+      "Currency": "USD",
+      "ImageURL": "https://ui5.sap.com/test-resources/sap/ui/documentation/sdk/images/HT-1016.jpg"
+    },
+    {
+      "ProductID": "HT-1018",
+      "ProductName": "4K Monitor 27 Ultra",
+      "Category": "Monitors",
+      "Description": "27 inch 4K IPS, HDR10, USB‑C (65W PD)",
+      "Price": "449.00",
+      "Currency": "USD",
+      "ImageURL": "https://ui5.sap.com/test-resources/sap/ui/documentation/sdk/images/HT-1017.jpg"
+    },
+    {
+      "ProductID": "HT-1019",
+      "ProductName": "UltraWide Monitor 34",
+      "Category": "Monitors",
+      "Description": "34 inch 3440×1440, 100Hz, Curved",
+      "Price": "599.00",
+      "Currency": "USD",
+      "ImageURL": "https://ui5.sap.com/test-resources/sap/ui/documentation/sdk/images/HT-1018.jpg"
+    },
+    {
+      "ProductID": "HT-1020",
+      "ProductName": "Portable SSD 1TB",
+      "Category": "Storage",
+      "Description": "USB‑C, NVMe, Up to 1,050MB/s",
+      "Price": "129.00",
+      "Currency": "USD",
+      "ImageURL": "https://ui5.sap.com/test-resources/sap/ui/documentation/sdk/images/HT-1019.jpg"
+    }
+    
+  ]
+}

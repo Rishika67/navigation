@@ -1,0 +1,33 @@
+<mvc:View
+    controllerName="app.navproject.controller.ProductDetailView"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:f="sap.ui.layout.form"
+    displayBlock="true">
+
+    <Page
+        id="detailPage"
+        title="Product Details"
+        showNavButton="true"
+        navButtonPress="onNavBack">
+
+        <content>
+            <f:SimpleForm editable="false">
+                <Label text="Product Name"/>
+                <Text text="{ProductsModel>ProductName}"/>
+
+                <Label text="Product ID"/>
+                <Text text="{ProductsModel>ProductID}"/>
+
+                <Label text="Category"/>
+                <Text text="{ProductsModel>Category}"/>
+
+                <Label text="Description"/>
+                <Text text="{ProductsModel>Description}"/>
+
+                <Label text="Price"/>
+                <Text text="{= ${ProductsModel>Price} + ' ' + ${ProductsModel>Currency} }"/>
+            </f:SimpleForm>
+        </content>
+    </Page>
+</mvc:View>

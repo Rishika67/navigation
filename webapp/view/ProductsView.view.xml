@@ -1,0 +1,43 @@
+<mvc:View controllerName="app.navproject.controller.ProductsView"
+xmlns:mvc="sap.ui.core.mvc"
+xmlns="sap.m">
+ 
+    <Page id="page" title="Products">
+ 
+    <subHeader>
+          <OverflowToolbar>
+        <SearchField id="_IDGenSearchField" search="onSearch" liveChange="onSearch"/>
+          </OverflowToolbar>
+    </subHeader>
+ 
+        <content>
+ 
+            <List id="productsList"
+                   items="{ProductsModel>/products}"
+                  mode="SingleSelectMaster"
+                  selectionChange="onItemSelect">
+ 
+                <ObjectListItem
+
+                    title="{ProductsModel>ProductName}"
+                    intro="{ProductsModel>ProductID}"
+                    icon="{ProductsModel>ImageURL}"
+                    type="Navigation">
+ 
+        <attributes>
+               <ObjectAttribute title="Category" text="{ProductsModel>Category}"/>
+                <ObjectAttribute title="Specification" text="{ProductsModel>Description}"/>
+        </attributes>
+          
+                </ObjectListItem>
+                
+ 
+            </List>
+ 
+        </content>
+ 
+    </Page>
+ 
+</mvc:View>
+
+ 
